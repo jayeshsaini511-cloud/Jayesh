@@ -1,0 +1,6 @@
+{
+  "name": "StudyGO AI",
+  "description": "Modern AI-powered study companion with smart quizzes, notes text extractor, study timers, calendars, analytics, and an intelligent chatbot assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
